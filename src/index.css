@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --deep-space: #0A0E1A;
+  --deep-space-2: #0F1424;
+  --oxygen-teal: #2DE2C5;
+  --gold: #E8B14C;
+  --warrior-bright: #F4F1E8;
+  --text-dim: #8A93A8;
+  --text-mid: #C2C8D6;
+  --glass-border: rgba(45, 226, 197, 0.18);
+  --glass-border-gold: rgba(232, 177, 76, 0.18);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--deep-space);
+  color: var(--warrior-bright);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
